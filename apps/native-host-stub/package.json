@@ -1,0 +1,6 @@
+{
+  "name": "native-host-stub",
+  "version": "0.0.1",
+  "main": "host.js",
+  "scripts": { "start": "node host.js" }
+}

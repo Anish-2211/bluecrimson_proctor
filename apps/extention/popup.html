@@ -1,0 +1,11 @@
+<!doctype html><html><body>
+  <h4>Proctor PoC</h4>
+  <button id="attest">Send Attestation (PoC)</button>
+  <script>
+    document.getElementById('attest').addEventListener('click', async ()=>{
+      // PoC: ask server to mark attestation (replace with real nonce/signed flow)
+      await fetch('http://localhost:4000/api/exam/attest', { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ examId: prompt('examId?'), attestation: prompt('attestation?') }) });
+      alert('attestation request sent (PoC)');
+    });
+  </script>
+</body></html>
